@@ -1,5 +1,25 @@
 # JSP-000404: verified partial Lean development
 
+## December 4, 2026 · The 39-point angle is exactly 1620/11 degrees
+
+Every set of 39 distinct planar points contains three forming an angle of at least 9π/11 (147.272727…°). For every strictly larger threshold there is a 39-point configuration with all angles below it. The value appears in Theorem 4.1 of Sendov's 1995 paper. This release gives a Lean proof for the 39-point case. [Final theorem](ThirtynineExact.lean) · [Verification record](jsp404-thirtynine-exact-20261204-verification.json) · [Paper](https://doi.org/10.1007/BF01874605)
+
+The new step lowers the maximum number of middle-family points from 27 to 26. Twenty-seven would force one of 44 copies of a seven-row pattern. That pattern forces the edge directions around a triangle into a single half-open semicircle. The three families together can contain at most 10 + 26 + 2 = 38 points. Restricting the earlier 40-point counterexamples gives the matching upper bound for 39.
+
+The full project passed 5,181 build jobs and 9,380 axiom reports. The sharpness and equality theorems depend on propext, Classical.choice and Quot.sound. The archive contains all 54 project modules needed for this result and pins Lean and mathlib. Its entry point was tested with compiled dependency modules cached. The generators reproduce the proof tables and certificate byte for byte. [Download the proof](jsp404-thirtynine-exact-20261204.tar.xz) · [SHA-256](jsp404-thirtynine-exact-20261204.tar.xz.sha256)
+
+```sh
+shasum -a 256 -c jsp404-thirtynine-exact-20261204.tar.xz.sha256
+tar -xJf jsp404-thirtynine-exact-20261204.tar.xz
+cd jsp404-thirtynine-exact-20261204
+shasum -a 256 -c MANIFEST.sha256
+lake exe cache get
+lake build
+lake env lean Prize/Audit.lean
+```
+
+Among the 38 cardinalities from 3 through 40, 32 now have exact values in this project. For 33 through 38 the verified interval is [(2117/2645)π, (9/11)π]. The classification for arbitrary cardinalities remains unproved here.
+
 ## November 26, 2026 · The 40-point angle is exactly 1620/11 degrees
 
 Every set of 40 distinct points in the Euclidean plane contains three forming an angle of at least 9π/11 (about 147.272727°). For every larger threshold a 40-point configuration has all angles below it. The numerical value appears in Sendov's 1995 classification. This release gives a Lean proof for the 40-point case. [Final theorem](FortyExact.lean) · [Verification record](jsp404-forty-exact-20261126-verification.json) · [Paper](https://doi.org/10.1007/BF01874605)
