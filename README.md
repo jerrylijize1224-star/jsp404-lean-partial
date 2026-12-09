@@ -1,5 +1,25 @@
 # JSP-000404: verified partial Lean development
 
+## December 9, 2026 · The sharp angle for 38 points is 1620/11 degrees
+
+Every set of 38 distinct points in the Euclidean plane contains three forming an angle of at least 9π/11 (about 147.272727°). For every larger threshold there is a 38-point example with all angles below it. The numerical value comes from Theorem 4.1 of Sendov's 1995 paper. This release formalizes the 38-point case in Lean. [Final theorem](ThirtyeightExact.lean) · [Verification record](jsp404-thirtyeight-exact-20261208-verification.json) · [Original paper](https://doi.org/10.1007/BF01874605)
+
+The middle family has at most 25 vertices. If it had 26 or more, the corresponding rows would occupy at least 26 of 28 colors and contain one of twenty forbidden patterns up to rotation or reflection. Twelve patterns contradict the directions around a triangle. The other eight contradict strict inequalities between edge directions within their sectors. Together with the existing bounds of ten single-arc vertices and two five-group vertices, at most 37 vertices can have all angles strictly below 9π/11. Restricting the 39-point examples gives the sharp upper bound for 38.
+
+All 5,213 build jobs and 9,435 axiom reports passed. The equality and sharpness theorems use propext, Classical.choice and Quot.sound. The download includes all 86 required project modules and the pinned dependency versions. The final theorem was also rebuilt from its bundled source using cached dependencies and its audit was repeated. [Download the proof](jsp404-thirtyeight-exact-20261208.tar.xz) · [SHA-256](jsp404-thirtyeight-exact-20261208.tar.xz.sha256)
+
+```sh
+shasum -a 256 -c jsp404-thirtyeight-exact-20261208.tar.xz.sha256
+tar -xJf jsp404-thirtyeight-exact-20261208.tar.xz
+cd jsp404-thirtyeight-exact-20261208
+shasum -a 256 -c MANIFEST.sha256
+lake exe cache get
+lake build
+lake env lean Prize/Audit.lean
+```
+
+The project has now verified exact angles for 33 of the 38 cardinalities from 3 through 40. The remaining five, 33 through 37, are bounded between (2117/2645)π and (9/11)π. The arbitrary-cardinality theorem remains open in this formalization.
+
 ## December 4, 2026 · The 39-point angle is exactly 1620/11 degrees
 
 Every set of 39 distinct planar points contains three forming an angle of at least 9π/11 (147.272727…°). For every strictly larger threshold there is a 39-point configuration with all angles below it. The value appears in Theorem 4.1 of Sendov's 1995 paper. This release gives a Lean proof for the 39-point case. [Final theorem](ThirtynineExact.lean) · [Verification record](jsp404-thirtynine-exact-20261204-verification.json) · [Paper](https://doi.org/10.1007/BF01874605)
