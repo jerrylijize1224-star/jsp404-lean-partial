@@ -1,5 +1,25 @@
 # JSP-000404: verified partial Lean development
 
+## December 12, 2026 · The sharp angle for 37 points is 1620/11 degrees
+
+Every set of 37 distinct points in the Euclidean plane contains three forming an angle of at least 9π/11 (about 147.272727°). For every larger threshold there is a 37-point example with all angles below it. The numerical value comes from Theorem 4.1 of Sendov's 1995 paper. This release formalizes the 37-point case in Lean. [Final theorem](ThirtysevenExact.lean) · [Verification record](jsp404-thirtyseven-exact-20261212-verification.json) · [Original paper](https://doi.org/10.1007/BF01874605)
+
+The middle family has at most 24 vertices. If it contained 25, its direction patterns would occupy at least 25 out of 28 colors. Lean verifies that such a selection must contain a forbidden configuration up to rotation or reflection. The argument uses 20 earlier geometric exclusions and 96 more, of which 26 use triangle directions alone and 70 also use strict inequalities between the positions of rays within sectors. The 18 stages of the counting proof finish by excluding the empty list of rows. Thus all three families together have at most 10 + 24 + 2 = 36 vertices if every angle is smaller than 9π/11. For the upper bound we restrict the 38-point counterexamples for larger thresholds.
+
+All 5,353 build jobs and 9,666 axiom reports passed. The equality and sharpness theorems use propext, Classical.choice and Quot.sound. The download includes all 226 required project modules and the pinned dependency versions. The final theorem was also rebuilt from its bundled source using cached dependencies and its audit was repeated. [Download the proof](jsp404-thirtyseven-exact-20261212.tar.xz) · [SHA-256](jsp404-thirtyseven-exact-20261212.tar.xz.sha256)
+
+```sh
+shasum -a 256 -c jsp404-thirtyseven-exact-20261212.tar.xz.sha256
+tar -xJf jsp404-thirtyseven-exact-20261212.tar.xz
+cd jsp404-thirtyseven-exact-20261212
+shasum -a 256 -c MANIFEST.sha256
+lake exe cache get
+lake build
+lake env lean Prize/Audit.lean
+```
+
+The project has now verified exact angles for 34 of the 38 cardinalities from 3 through 40. The remaining four, 33 through 36, are bounded between (2117/2645)π and (9/11)π. The arbitrary-cardinality theorem remains open in this formalization.
+
 ## December 9, 2026 · The sharp angle for 38 points is 1620/11 degrees
 
 Every set of 38 distinct points in the Euclidean plane contains three forming an angle of at least 9π/11 (about 147.272727°). For every larger threshold there is a 38-point example with all angles below it. The numerical value comes from Theorem 4.1 of Sendov's 1995 paper. This release formalizes the 38-point case in Lean. [Final theorem](ThirtyeightExact.lean) · [Verification record](jsp404-thirtyeight-exact-20261208-verification.json) · [Original paper](https://doi.org/10.1007/BF01874605)

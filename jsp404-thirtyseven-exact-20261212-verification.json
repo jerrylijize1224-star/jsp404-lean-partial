@@ -1,0 +1,1606 @@
+{
+  "result": "alpha 37 = 9*pi/11 = 1620/11 degrees",
+  "equality": "Prize.JSP404.alpha_thirtyseven",
+  "sharpness": "Prize.JSP404.thirtyseven_isSharpBound",
+  "date_verified": "2026-12-12",
+  "scope": "All sets of 37 distinct Euclidean plane points. The general Sendov classification remains unproved in the project.",
+  "previous_public_commit": "71966b773659140b8f657fccb2cbf5cc0697ec2b",
+  "remaining_3_through_40": [
+    33,
+    34,
+    35,
+    36
+  ],
+  "remaining_interval_radians": [
+    "(2117/2645)*pi",
+    "9*pi/11"
+  ],
+  "family_upper_bounds": [
+    10,
+    24,
+    2
+  ],
+  "middle_rows": 154,
+  "colors": 28,
+  "previous_forbidden_patterns": 20,
+  "new_forbidden_patterns": 96,
+  "new_triangle_patterns": 26,
+  "new_ordered_patterns": 70,
+  "stages": 18,
+  "stage_input_clauses": 13627,
+  "stage_rup_steps": 16720,
+  "dihedral_transformations": 44,
+  "lrat_certificates": {
+    "Prize.JSP404.Sector22Steps37.Step00Certificate": {
+      "input_clauses": 759,
+      "rup_additions": 1664
+    },
+    "Prize.JSP404.Sector22Steps37.Step01Certificate": {
+      "input_clauses": 497,
+      "rup_additions": 331
+    },
+    "Prize.JSP404.Sector22Steps37.Step02Certificate": {
+      "input_clauses": 844,
+      "rup_additions": 1220
+    },
+    "Prize.JSP404.Sector22Steps37.Step03Certificate": {
+      "input_clauses": 872,
+      "rup_additions": 1469
+    },
+    "Prize.JSP404.Sector22Steps37.Step04Certificate": {
+      "input_clauses": 917,
+      "rup_additions": 1706
+    },
+    "Prize.JSP404.Sector22Steps37.Step05Certificate": {
+      "input_clauses": 701,
+      "rup_additions": 535
+    },
+    "Prize.JSP404.Sector22Steps37.Step06Certificate": {
+      "input_clauses": 637,
+      "rup_additions": 503
+    },
+    "Prize.JSP404.Sector22Steps37.Step07Certificate": {
+      "input_clauses": 1141,
+      "rup_additions": 2018
+    },
+    "Prize.JSP404.Sector22Steps37.Step08Certificate": {
+      "input_clauses": 789,
+      "rup_additions": 950
+    },
+    "Prize.JSP404.Sector22Steps37.Step09Certificate": {
+      "input_clauses": 587,
+      "rup_additions": 392
+    },
+    "Prize.JSP404.Sector22Steps37.Step10Certificate": {
+      "input_clauses": 712,
+      "rup_additions": 635
+    },
+    "Prize.JSP404.Sector22Steps37.Step11Certificate": {
+      "input_clauses": 583,
+      "rup_additions": 425
+    },
+    "Prize.JSP404.Sector22Steps37.Step12Certificate": {
+      "input_clauses": 977,
+      "rup_additions": 1313
+    },
+    "Prize.JSP404.Sector22Steps37.Step13Certificate": {
+      "input_clauses": 735,
+      "rup_additions": 586
+    },
+    "Prize.JSP404.Sector22Steps37.Step14Certificate": {
+      "input_clauses": 874,
+      "rup_additions": 949
+    },
+    "Prize.JSP404.Sector22Steps37.Step15Certificate": {
+      "input_clauses": 816,
+      "rup_additions": 989
+    },
+    "Prize.JSP404.Sector22Steps37.Step16Certificate": {
+      "input_clauses": 837,
+      "rup_additions": 852
+    },
+    "Prize.JSP404.Sector22Steps37.Step17Certificate": {
+      "input_clauses": 349,
+      "rup_additions": 183
+    },
+    "Prize.JSP404.Sector22Cores37.Core26": {
+      "input_clauses": 66,
+      "rup_additions": 53
+    },
+    "Prize.JSP404.Sector22Cores37.Core27": {
+      "input_clauses": 55,
+      "rup_additions": 55
+    },
+    "Prize.JSP404.Sector22Cores37.Core28": {
+      "input_clauses": 68,
+      "rup_additions": 53
+    },
+    "Prize.JSP404.Sector22Cores37.Core29": {
+      "input_clauses": 118,
+      "rup_additions": 117
+    },
+    "Prize.JSP404.Sector22Cores37.Core30": {
+      "input_clauses": 242,
+      "rup_additions": 236
+    },
+    "Prize.JSP404.Sector22Cores37.Core31": {
+      "input_clauses": 150,
+      "rup_additions": 149
+    },
+    "Prize.JSP404.Sector22Cores37.Core32": {
+      "input_clauses": 234,
+      "rup_additions": 221
+    },
+    "Prize.JSP404.Sector22Cores37.Core33": {
+      "input_clauses": 93,
+      "rup_additions": 84
+    },
+    "Prize.JSP404.Sector22Cores37.Core34": {
+      "input_clauses": 78,
+      "rup_additions": 75
+    },
+    "Prize.JSP404.Sector22Cores37.Core35": {
+      "input_clauses": 93,
+      "rup_additions": 99
+    },
+    "Prize.JSP404.Sector22Cores37.Core36": {
+      "input_clauses": 116,
+      "rup_additions": 101
+    },
+    "Prize.JSP404.Sector22Cores37.Core37": {
+      "input_clauses": 264,
+      "rup_additions": 274
+    },
+    "Prize.JSP404.Sector22Cores37.Core38": {
+      "input_clauses": 95,
+      "rup_additions": 84
+    },
+    "Prize.JSP404.Sector22Cores37.Core39": {
+      "input_clauses": 94,
+      "rup_additions": 83
+    },
+    "Prize.JSP404.Sector22Cores37.Core40": {
+      "input_clauses": 150,
+      "rup_additions": 159
+    },
+    "Prize.JSP404.Sector22Cores37.Core41": {
+      "input_clauses": 126,
+      "rup_additions": 113
+    },
+    "Prize.JSP404.Sector22Cores37.Core42": {
+      "input_clauses": 112,
+      "rup_additions": 112
+    },
+    "Prize.JSP404.Sector22Cores37.Core43": {
+      "input_clauses": 304,
+      "rup_additions": 318
+    },
+    "Prize.JSP404.Sector22Cores37.Core44": {
+      "input_clauses": 105,
+      "rup_additions": 108
+    },
+    "Prize.JSP404.Sector22Cores37.Core45": {
+      "input_clauses": 358,
+      "rup_additions": 361
+    },
+    "Prize.JSP404.Sector22Cores37.Core46": {
+      "input_clauses": 128,
+      "rup_additions": 113
+    },
+    "Prize.JSP404.Sector22Cores37.Core47": {
+      "input_clauses": 85,
+      "rup_additions": 84
+    },
+    "Prize.JSP404.Sector22Cores37.Core48": {
+      "input_clauses": 172,
+      "rup_additions": 139
+    },
+    "Prize.JSP404.Sector22Cores37.Core49": {
+      "input_clauses": 214,
+      "rup_additions": 254
+    },
+    "Prize.JSP404.Sector22Cores37.Core50": {
+      "input_clauses": 106,
+      "rup_additions": 105
+    },
+    "Prize.JSP404.Sector22Cores37.Core51": {
+      "input_clauses": 131,
+      "rup_additions": 126
+    },
+    "Prize.JSP404.Sector22Cores37.Core52": {
+      "input_clauses": 93,
+      "rup_additions": 93
+    },
+    "Prize.JSP404.Sector22Cores37.Core53": {
+      "input_clauses": 83,
+      "rup_additions": 66
+    },
+    "Prize.JSP404.Sector22Cores37.Core54": {
+      "input_clauses": 94,
+      "rup_additions": 77
+    },
+    "Prize.JSP404.Sector22Cores37.Core55": {
+      "input_clauses": 109,
+      "rup_additions": 99
+    },
+    "Prize.JSP404.Sector22Cores37.Core56": {
+      "input_clauses": 231,
+      "rup_additions": 275
+    },
+    "Prize.JSP404.Sector22Cores37.Core57": {
+      "input_clauses": 98,
+      "rup_additions": 69
+    },
+    "Prize.JSP404.Sector22Cores37.Core58": {
+      "input_clauses": 97,
+      "rup_additions": 66
+    },
+    "Prize.JSP404.Sector22Cores37.Core59": {
+      "input_clauses": 281,
+      "rup_additions": 273
+    },
+    "Prize.JSP404.Sector22Cores37.Core60": {
+      "input_clauses": 107,
+      "rup_additions": 99
+    },
+    "Prize.JSP404.Sector22Cores37.Core61": {
+      "input_clauses": 205,
+      "rup_additions": 192
+    },
+    "Prize.JSP404.Sector22Cores37.Core62": {
+      "input_clauses": 132,
+      "rup_additions": 125
+    },
+    "Prize.JSP404.Sector22Cores37.Core63": {
+      "input_clauses": 221,
+      "rup_additions": 213
+    },
+    "Prize.JSP404.Sector22Cores37.Core64": {
+      "input_clauses": 203,
+      "rup_additions": 203
+    },
+    "Prize.JSP404.Sector22Cores37.Core65": {
+      "input_clauses": 452,
+      "rup_additions": 465
+    },
+    "Prize.JSP404.Sector22Cores37.Core66": {
+      "input_clauses": 135,
+      "rup_additions": 158
+    },
+    "Prize.JSP404.Sector22Cores37.Core67": {
+      "input_clauses": 192,
+      "rup_additions": 200
+    },
+    "Prize.JSP404.Sector22Cores37.Core68": {
+      "input_clauses": 406,
+      "rup_additions": 445
+    },
+    "Prize.JSP404.Sector22Cores37.Core69": {
+      "input_clauses": 149,
+      "rup_additions": 109
+    },
+    "Prize.JSP404.Sector22Cores37.Core70": {
+      "input_clauses": 253,
+      "rup_additions": 232
+    },
+    "Prize.JSP404.Sector22Cores37.Core71": {
+      "input_clauses": 238,
+      "rup_additions": 240
+    },
+    "Prize.JSP404.Sector22Cores37.Core72": {
+      "input_clauses": 238,
+      "rup_additions": 236
+    },
+    "Prize.JSP404.Sector22Cores37.Core73": {
+      "input_clauses": 379,
+      "rup_additions": 372
+    },
+    "Prize.JSP404.Sector22Cores37.Core74": {
+      "input_clauses": 378,
+      "rup_additions": 395
+    },
+    "Prize.JSP404.Sector22Cores37.Core75": {
+      "input_clauses": 514,
+      "rup_additions": 485
+    },
+    "Prize.JSP404.Sector22Cores37.Core76": {
+      "input_clauses": 528,
+      "rup_additions": 608
+    },
+    "Prize.JSP404.Sector22Cores37.Core77": {
+      "input_clauses": 269,
+      "rup_additions": 233
+    },
+    "Prize.JSP404.Sector22Cores37.Core78": {
+      "input_clauses": 417,
+      "rup_additions": 447
+    },
+    "Prize.JSP404.Sector22Cores37.Core79": {
+      "input_clauses": 295,
+      "rup_additions": 317
+    },
+    "Prize.JSP404.Sector22Cores37.Core80": {
+      "input_clauses": 261,
+      "rup_additions": 284
+    },
+    "Prize.JSP404.Sector22Cores37.Core81": {
+      "input_clauses": 282,
+      "rup_additions": 288
+    },
+    "Prize.JSP404.Sector22Cores37.Core82": {
+      "input_clauses": 592,
+      "rup_additions": 601
+    },
+    "Prize.JSP404.Sector22Cores37.Core83": {
+      "input_clauses": 248,
+      "rup_additions": 227
+    },
+    "Prize.JSP404.Sector22Cores37.Core84": {
+      "input_clauses": 375,
+      "rup_additions": 351
+    },
+    "Prize.JSP404.Sector22Cores37.Core85": {
+      "input_clauses": 427,
+      "rup_additions": 403
+    },
+    "Prize.JSP404.Sector22Cores37.Core86": {
+      "input_clauses": 310,
+      "rup_additions": 284
+    },
+    "Prize.JSP404.Sector22Cores37.Core87": {
+      "input_clauses": 375,
+      "rup_additions": 354
+    },
+    "Prize.JSP404.Sector22Cores37.Core88": {
+      "input_clauses": 450,
+      "rup_additions": 424
+    },
+    "Prize.JSP404.Sector22Cores37.Core89": {
+      "input_clauses": 401,
+      "rup_additions": 346
+    },
+    "Prize.JSP404.Sector22Cores37.Core90": {
+      "input_clauses": 545,
+      "rup_additions": 498
+    },
+    "Prize.JSP404.Sector22Cores37.Core91": {
+      "input_clauses": 847,
+      "rup_additions": 938
+    },
+    "Prize.JSP404.Sector22Cores37.Core92": {
+      "input_clauses": 292,
+      "rup_additions": 266
+    },
+    "Prize.JSP404.Sector22Cores37.Core93": {
+      "input_clauses": 497,
+      "rup_additions": 486
+    },
+    "Prize.JSP404.Sector22Cores37.Core94": {
+      "input_clauses": 367,
+      "rup_additions": 331
+    },
+    "Prize.JSP404.Sector22Cores37.Core95": {
+      "input_clauses": 240,
+      "rup_additions": 234
+    }
+  },
+  "build_jobs": 5353,
+  "audited_declarations": 9666,
+  "axiom_free_declarations": 137,
+  "bundle_build_jobs": 2848,
+  "bundle_project_proof_modules": 226,
+  "bundle_audited_declarations": 231,
+  "bundle_build_scope": "In a separate source directory the final theorem and package entry were rebuilt from source using the 225 already verified dependency modules and the pinned mathlib cache. Every bundled proof module matches its verified workspace source byte for byte.",
+  "generated_source_check": "Seven scripts reproduced the finite tables, geometric modules and packing certificates byte for byte. The certificate generator uses the bundled witnesses and CaDiCaL 2.1.2 from the pinned Lean toolchain.",
+  "source_and_search_scope": "Sendov established the numerical values in Acta Math. Hungar. 69 (1995), Theorem 4.1 on p. 42. This work formalizes the finite case. The project reviewed both the English and Russian papers. There was no new literature or priority search for this release.",
+  "new_audit_dependencies": {
+    "Prize.JSP404.Sector22.move_row_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Model.no_rotated_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Palette.absent_card_le_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.RowRotation.inverse_left": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.RowRotation.shifted_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.RowRotation.undo_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.RowRotation.compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.RowRotation.shift_move": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.RowRotation.avoids_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core00.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core01.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core02.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core03.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core04.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core05.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core06.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core07.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core08.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core09.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core10.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core11.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core12.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core13.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core14.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core15.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core16.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core17.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core18.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core19.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core20.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core21.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core22.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core23.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core24.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core25.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core26.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core26.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core27.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core27.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core28.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core28.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core29.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core29.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core30.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core30.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core31.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core31.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core32.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core32.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core33.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core33.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core34.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core34.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core35.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core35.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core36.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core36.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core37.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core37.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core38.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core38.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core39.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core39.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core40.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core40.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core41.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core41.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core42.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core42.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core43.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core43.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core44.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core44.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core45.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core45.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core46.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core46.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core47.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core47.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core48.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core48.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core49.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core49.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core50.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core50.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core51.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core51.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core52.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core52.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core53.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core53.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core54.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core54.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core55.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core55.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core56.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core56.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core57.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core57.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core58.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core58.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core59.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core59.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core60.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core60.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core61.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core61.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core62.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core62.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core63.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core63.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core64.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core64.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core65.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core65.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core66.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core66.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core67.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core67.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core68.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core68.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core69.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core69.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core70.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core70.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core71.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core71.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core72.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core72.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core73.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core73.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core74.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core74.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core75.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core75.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core76.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core76.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core77.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core77.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core78.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core78.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core79.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core79.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core80.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core80.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core81.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core81.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core82.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core82.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core83.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core83.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core84.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core84.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core85.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core85.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core86.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core86.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core87.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core87.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core88.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core88.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core89.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core89.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core90.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core90.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core91.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core91.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core92.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core92.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core93.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core93.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core94.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core94.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core95.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.Core95.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.row_injective": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Cores37.excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.all_shifts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.first_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.persist_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.increment_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.last_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.pair_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.orbit_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.learned_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.unit_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.occupied_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.options_sat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step00.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step00.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step01.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step01.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step02.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step02.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step03.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step03.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step04.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step04.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step05.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step05.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step06.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step06.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step07.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step07.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step08.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step08.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step09.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step09.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step10.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step10.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step11.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step11.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step12.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step12.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step13.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step13.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step14.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step14.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step15.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step15.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step16.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step16.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step17.certificate.unsat": [
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.Step17.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.passed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Course37.impossible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Model.middle_card_le_twentyfour": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.Sector22.Model.card_le_thirtysix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.guaranteedAngle_nine_pi_elevenths_of_thirtyseven": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.thirtyseven_isSharpBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Prize.JSP404.alpha_thirtyseven": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "source_sha256_by_module": {
+    "Prize.JSP404.Basic": "3c7d576279ed91121740df659fcb0026e35d49b6691c23242de1ca45a6af0bce",
+    "Prize.JSP404.BinaryScaleConstruction": "85ad5e7bcbe11f83b22e5118c7346068a029c2850453d60baab1337aa8f675e2",
+    "Prize.JSP404.ClusterApproximation": "d81372f2d7bce2fdeaf1c9e455d207b15b8190961acc42178b1a2b2b82db9f84",
+    "Prize.JSP404.CompactDirectionSpace": "83f2107b41abe8d0f98380b27438c66ffa902bee36aba6a5f900f5abe9f0faf9",
+    "Prize.JSP404.Counting": "0f3b14b1cf3347e897c1c1df420a37b1c9c3cdfd19e51c5b5d063046f99d8208",
+    "Prize.JSP404.DifferenceCertificate": "afb387cb10d6188d86d0ff76def3292bf5d801bbb0ba19831e90228d915cebcd",
+    "Prize.JSP404.DifferenceSat": "f42a18c1063fdc3454a43ffc4f0ab7bccbae73b24785a0719fb7f66161a42d4c",
+    "Prize.JSP404.DirectionCover": "6291d1cf070a3108e4eaa66299bc9068894aff11e1f741cad4f4de06f2d118d7",
+    "Prize.JSP404.EdgeDirectionLowerBound": "f1cd206075433065aa2e17deb65ff0c91f28e9cbc47cdee31d4230a045f20010",
+    "Prize.JSP404.EquallySpacedBinaryAxes": "bc977171c0404ec5ab0c760f7e8673a672e93369e9c4553b2fc7d7b64b3a1111",
+    "Prize.JSP404.FiniteAngleApproximation": "99be7bda74da7e7619ab12630c3822618fed194eae0e76d57823a0a931389704",
+    "Prize.JSP404.FiniteCardinalityCNF": "ea096a09deba84e2c5e4834df491cf431f9ac2afd9f846c261f5595d121d38fc",
+    "Prize.JSP404.FiniteCliqueCertificate": "caded4cdc0c643fc0a63e54c20b7fd24915d702829dfad07b1be304fb649b004",
+    "Prize.JSP404.FiniteCliqueCover": "c8c0fb86e1cb46fc190d67f7b2fb6a20c864282af5ed10804765acf25c20d6cb",
+    "Prize.JSP404.FinitePeriodicGap": "fd192cf7823c4714d989d6c8e9868cfd16428f7d39a651ddc4c8def6703ac1d6",
+    "Prize.JSP404.FirstBandAxes": "7f78a81b4eb98fbeb390919fa4655e3c61bd91a5490794d3f495c61a628ef615",
+    "Prize.JSP404.FirstBandConstruction": "92e2b037847f51787875f0e87437403c9c5787e13eb49ef52f62a4948c00f576",
+    "Prize.JSP404.FirstBandTriangle": "adc469bb21fb507d6b407b36c29a37126c3e985f9effd07bccdedbab66f9e492",
+    "Prize.JSP404.FortyExact": "5cf4d560de30951c3334aa262b2903013a0d6f29c73e14b2fe77078576048007",
+    "Prize.JSP404.FourCentreConvex": "d6af2513e11e17cfbe87b61d50963cf34ecc4e0451a28a7831ec807977f02725",
+    "Prize.JSP404.FourCentreConvexGeometry": "25946def22e5c18deab2fab06a7fea3d2247ca1226d971e040125cf7fc9518f3",
+    "Prize.JSP404.FourCentreInterior": "9c827959b078c8c5ffd4534684ab054f3009e6a735b2ac32591b8f7a0ec09b91",
+    "Prize.JSP404.FourCentreInteriorGeometry": "60f31ab69c3e5d8fac62f98a4278f2c17c70ed5ea113ee02955b8db4b51eb43b",
+    "Prize.JSP404.FourCentreLocalIndex": "bdf622662ae71d123a3131c40e3e0de43068d4ac28e6e16e1a710490937962c4",
+    "Prize.JSP404.GapIntervalCover": "755ff6d328a4b02b2d9f2504d2c1d37164a349fe329c407ee690d7e1bf294bba",
+    "Prize.JSP404.GapSectorCounting": "865c8971594455b76a1c2bc5246e9a8ed267a66d6dd3206b7a39c8596a57c29e",
+    "Prize.JSP404.GeneralAngleBounds": "b9480b5ca3b4786f0564c71d5cd6c9c1dc9f1c31cc80d519cea5f63bad8417ae",
+    "Prize.JSP404.GeneralizedDirectionCover": "4a26df97f876960c7f5910b594e08811229423edf9a0763deb85457c9a16f7ac",
+    "Prize.JSP404.IndexedCliqueCover": "73320945c0c121b49c3a0f1590bd4dd27f4084b21f927a3aec31aca6b67ebc81",
+    "Prize.JSP404.ProjectiveCoordinates": "5df9005e5bda6d3cb5bc97fd38d49596cea25a162ca9f7295e602ded9898f9af",
+    "Prize.JSP404.ProjectiveThreeDirections": "5d8d8ca8bc8eed2f8aed34821beaafd1b597c111a30cfeb227fa4a8d83510c48",
+    "Prize.JSP404.QuantitativeLowerBound": "9e29887bc8ddabafde364cbd30f85c3a2cd386486f5a10e369e8b0ad21e48ec8",
+    "Prize.JSP404.QuantitativeSectorCover": "5a265b7d638a10ab8f988e9ba547dd40508e526f6627e86c72e46a80c711209b",
+    "Prize.JSP404.Sector22Angles": "03fc0d7975602339c9bf286585d4ea363f4479c693001435b1a5ad0d366ea5ae",
+    "Prize.JSP404.Sector22CoreCatalog": "e2561c13ec73bdf0884b6c47627df13fcba3f888524e429cfd001bf9dabef9f3",
+    "Prize.JSP404.Sector22CoreCatalog37": "571f8f92e9a0d15383305858b85eea028ba71f6dc2a759da69263bca74b408b6",
+    "Prize.JSP404.Sector22CoreExclusions": "8e45327caebdd0cb6780dd06dc842db0d8caf8f734651394c2e10959be41ff26",
+    "Prize.JSP404.Sector22CoreExclusions37": "6a1fadc4bd0452f4111e04a3ba550988ad0bb097499d1ccd403ba1b746cb256e",
+    "Prize.JSP404.Sector22CoreTransport": "b2ea5b83927be2d786e0e4d1ca5d1441955bff80be8652a9b341d0c215a1d3fd",
+    "Prize.JSP404.Sector22Cores37.Core00": "86a8a0540e2e43098ab868cf6dfdbf3d1db9ed30649f3c6b26c3d67ce4328b4f",
+    "Prize.JSP404.Sector22Cores37.Core01": "6d41cdaf8a227c9142898c769a803a79d20fc87ff18224529bf3f60c8f721cab",
+    "Prize.JSP404.Sector22Cores37.Core02": "ab0c1d4ac678b1bf36325cd6db248e4b5ab10fa533d282c15c28dda2959a1d4e",
+    "Prize.JSP404.Sector22Cores37.Core03": "5899b890f9cc76810497f431eabbd149c072115cef9aa555185895bb71dd6297",
+    "Prize.JSP404.Sector22Cores37.Core04": "66f199f19b635976644e3193cd668ac2af5fa2bd869a84caf0953f45d8ae3b6d",
+    "Prize.JSP404.Sector22Cores37.Core05": "5bd55db812d8db54c54045f3fa70cf3cfa5f360d77b2f3e559729ea42d94a364",
+    "Prize.JSP404.Sector22Cores37.Core06": "8afbb67287f904e7876491c37532667c8aed3728e99728896ce0519781d79815",
+    "Prize.JSP404.Sector22Cores37.Core07": "f71bfee6ded630e5afc60420158151abb08fca5b1d7990defea41df683e13ec7",
+    "Prize.JSP404.Sector22Cores37.Core08": "c66d2b08d653523df3e33baa8093b268a2c048132915b04bcbf3b0bda725f298",
+    "Prize.JSP404.Sector22Cores37.Core09": "f83e9542662de11ab0f25829355c3ead3398a4747a7758a0a414ed54964f34cf",
+    "Prize.JSP404.Sector22Cores37.Core10": "c0c56e3ec75a0f1d05ea0294670176b6a79d8ded8cab9b0948ef8e26ec5860c4",
+    "Prize.JSP404.Sector22Cores37.Core11": "7ee81f5d0de538bd0bea32a5401feae613e763f2e1971ac65b21bcffb3e5416a",
+    "Prize.JSP404.Sector22Cores37.Core12": "ca297421b8264bd32288734652c594246c8de1d857639872960482ce8cbb261e",
+    "Prize.JSP404.Sector22Cores37.Core13": "27978d52d62c2e98a23132d07890fb20ff73f3b36ebbcafed037dec1b91b5f42",
+    "Prize.JSP404.Sector22Cores37.Core14": "02db165a969a72b0345192cb16fdcc26e7dc624712d15b5aa70597624441329f",
+    "Prize.JSP404.Sector22Cores37.Core15": "a7e0557e28006b39e141e6fba38549b829e5177133f6842ac1f98c5cdfa9b474",
+    "Prize.JSP404.Sector22Cores37.Core16": "30ce8c842038656e0278a8e6c33a8cc415841bc8cf541250ca15a450687092b5",
+    "Prize.JSP404.Sector22Cores37.Core17": "d0f90e6fb839632204e0c549b3d5eeacba1e4e056acdb3ac042b705823e4b14f",
+    "Prize.JSP404.Sector22Cores37.Core18": "0ad98cb2208a08146af049c27709741e77d04135cfa36d3d6e9138add94ef759",
+    "Prize.JSP404.Sector22Cores37.Core19": "e86fc0399fd5bec58dcf665a99164d868d8a106d219d1d8f817bf0bfed75a5bf",
+    "Prize.JSP404.Sector22Cores37.Core20": "15eeb676e8a100b0a3f23866667589e1217225228450059991a21cb88577ed0a",
+    "Prize.JSP404.Sector22Cores37.Core21": "3e0f271aedc0ea2af15a56ca990c3fbcd8cf18c8ad4ab4df5cbdb5a4c709949d",
+    "Prize.JSP404.Sector22Cores37.Core22": "874124d931aa4311665ea107165a81839d565d5038048797dce64e13ec6d48bf",
+    "Prize.JSP404.Sector22Cores37.Core23": "8fc046c16892e9decd68d48c7536fe779453b33763b9aa6914fa570e619948a5",
+    "Prize.JSP404.Sector22Cores37.Core24": "3790167885fcc57dfbc08b0debf1afa0c401f0ea39b4d2dc28745efac7e82da3",
+    "Prize.JSP404.Sector22Cores37.Core25": "4a49c6bece9883aa15930a5d5bcc854e3e984000a6f21b1bb34586fd3ee3c610",
+    "Prize.JSP404.Sector22Cores37.Core26": "663e2cb6d3a3b827e54a3d065e65a0403bb657812cc8cd28c073c5865e904077",
+    "Prize.JSP404.Sector22Cores37.Core27": "cec2671edb5f49af18b8e02b998bbd5b32ec985b1a31f57e81587e3eff8a78ed",
+    "Prize.JSP404.Sector22Cores37.Core28": "f8e8d5063f6c7d00871bf82e35d781e02a904268c2308fd16136f376ee7c9890",
+    "Prize.JSP404.Sector22Cores37.Core29": "d8ed6e566e54132f6f3e39de377f5ff99a8ae7ef0836002c3587bb7e1fd266b5",
+    "Prize.JSP404.Sector22Cores37.Core30": "2a2ef983648a6bcac8f5ca6655b340007fe3d18f5851a4bf03c145af914107d5",
+    "Prize.JSP404.Sector22Cores37.Core31": "5a5aa16b82fe28407ae24ef7a22571de0a33219e7d7f1d3f314457ee85c094ab",
+    "Prize.JSP404.Sector22Cores37.Core32": "7ac7db89ff6c7abb4ff80615727edd6194a6393f57ee0e86c9e8bde751b734b7",
+    "Prize.JSP404.Sector22Cores37.Core33": "f1f54cafdabd567fdbcdcad3360d323e088bc58c27f4e25abac8a570d511efe4",
+    "Prize.JSP404.Sector22Cores37.Core34": "3ca53728ca7b5b89dc6d0afdf7a8d08300d1db23aac68aa55ab224684610f993",
+    "Prize.JSP404.Sector22Cores37.Core35": "a69992c02863c23826f25a36e785b70330a10eef414c501cf20d932cb0902f7d",
+    "Prize.JSP404.Sector22Cores37.Core36": "20b908be88b4ac662df2032a7328539080e9b52e73b85b53c950095c2c872dcb",
+    "Prize.JSP404.Sector22Cores37.Core37": "4149365d78c77ca468792c7591b21ad5112a50f4524b944956ed3cee2001e30a",
+    "Prize.JSP404.Sector22Cores37.Core38": "9ab21fb72d36c2e60176340cdf8d47f118a27eb3e4f9ac578f65fd4459ccf9dc",
+    "Prize.JSP404.Sector22Cores37.Core39": "ca70676d13b33c2b295b7bf41bc5ca41876257e1bb23dc65421753df37d8b3af",
+    "Prize.JSP404.Sector22Cores37.Core40": "71cb6a8791059dcd9bbd5a4a45746652f74f5e51dbdfaf40940ecde7f759b68c",
+    "Prize.JSP404.Sector22Cores37.Core41": "9bd1fe3c20d0fcc6ae6fccd0e73a95fb2251b73969887ad38ce3a60d0b336976",
+    "Prize.JSP404.Sector22Cores37.Core42": "e8ba8ed49fae70004a9a049ce4530fb23bc95b5d373683a26797dd9555418134",
+    "Prize.JSP404.Sector22Cores37.Core43": "407dde8c8e7769ccaf6dc4d3b2a53a95fb5fef0ee97da5b4a3d31d732aa69878",
+    "Prize.JSP404.Sector22Cores37.Core44": "1a6dde68c8a7d1411a6d376fb3f79dd217cc770a067f12d49ff3012e5ffcd7dd",
+    "Prize.JSP404.Sector22Cores37.Core45": "6d8429aef8bac65b26643ccb05e5f6b7defc74401c7e5cde3beb7d052407709a",
+    "Prize.JSP404.Sector22Cores37.Core46": "693584a60f2579501446e87927815bce9eefccaf4480c34f9ad32b3dedc43061",
+    "Prize.JSP404.Sector22Cores37.Core47": "df3b06067937fbce83683aeab3049f6f25c7e739e2fa9cdb02f8079174c77c3a",
+    "Prize.JSP404.Sector22Cores37.Core48": "e46bb19116976a31fc15e1694d57b489ec46e2a362d20296befb9f97daa70562",
+    "Prize.JSP404.Sector22Cores37.Core49": "ca515f80e55d2b9c7be0b88fd28a3dd6aa9a272944310b70ae585255d387cd11",
+    "Prize.JSP404.Sector22Cores37.Core50": "80aae0aa9fe637d0b7693dbc00a81454e1fab565b861bb35df30ef2ddfad6d91",
+    "Prize.JSP404.Sector22Cores37.Core51": "3c6eae15946667ee6056a2cc75850eefc480d2883011da492c7a4bbf784a5160",
+    "Prize.JSP404.Sector22Cores37.Core52": "d8139cfee1385b7f773b89a803179d2b2cb728a9b730b5b180a8e723dd4ad4ae",
+    "Prize.JSP404.Sector22Cores37.Core53": "47f0153fbe252478cfab55b1a205c580ddd87fc45e0ad2b98a7e4f6f725b41c9",
+    "Prize.JSP404.Sector22Cores37.Core54": "a63f1091745bc4844cfc019764f325305fabd8c64fa48ad6dd309dde20fcf897",
+    "Prize.JSP404.Sector22Cores37.Core55": "b9ff5f4b2e222eda638fbe72c31da86f84d0ce1468df7530f3a1d516865e13af",
+    "Prize.JSP404.Sector22Cores37.Core56": "958688f087fdf21aea8e80c101709b5982163ffb8de452e7522b76f027992c7f",
+    "Prize.JSP404.Sector22Cores37.Core57": "2cbed2588c01d40e348822570ece63db71f521815a73ffede16d7fe8ee7ebb1e",
+    "Prize.JSP404.Sector22Cores37.Core58": "e49c922d732c1aa93effb4fa807dbbf613a014fd58bb31e7a1a89831674eac54",
+    "Prize.JSP404.Sector22Cores37.Core59": "beb156c70ed183b5899f41d0be3c14c710de222a4c48f485c3673563c40b639a",
+    "Prize.JSP404.Sector22Cores37.Core60": "036fc7375f7bf35419b1f7ac8703bf757f85a578ea048d62e70e25450d5e8864",
+    "Prize.JSP404.Sector22Cores37.Core61": "49acce9ebc59cd3a19f18c2a38d8ccd223a6a1f8f74895e09f6c38e6b21ceaa3",
+    "Prize.JSP404.Sector22Cores37.Core62": "ec4649eb11832c22ba0d09b17120aff576c85fb1337eeaa05e6cadd1d4fdadf6",
+    "Prize.JSP404.Sector22Cores37.Core63": "68418e4720c941d7e5856919348028ea2a0122f367367d0780d0a92399d7c348",
+    "Prize.JSP404.Sector22Cores37.Core64": "7b48cecf793c0c0941b71d71b0ec74caebae9000a197b82b189a756dfbd71d35",
+    "Prize.JSP404.Sector22Cores37.Core65": "fd46eccdd1a907fe27d91c74c2dc0084b7313174fdab024f66dd0100508b4a78",
+    "Prize.JSP404.Sector22Cores37.Core66": "9f5138e091d7bd798ef58c1148081f5b257fe1d02b5fc2ac815df9c7732fcd41",
+    "Prize.JSP404.Sector22Cores37.Core67": "38b25f72f93d18e38698d2fe3cde99e94bdd86534fa9ecc8a2577e634d3b36c0",
+    "Prize.JSP404.Sector22Cores37.Core68": "6cb454cd141a6b3a1566e5011e45cda50c4251eb80b76e10fcd9789bebc0b1d8",
+    "Prize.JSP404.Sector22Cores37.Core69": "0eb87bc20e206081510dc3afc82a6911b16570562f3a3d930570143f8bf870ce",
+    "Prize.JSP404.Sector22Cores37.Core70": "98645189de014aa99e323d07e2fc16c4cbb32c5e41de58d9dad32a2630cd7b0a",
+    "Prize.JSP404.Sector22Cores37.Core71": "04f81c0473348c7f1ea69c5a72d002638c7fca1e2560014cdb0e941320f9f365",
+    "Prize.JSP404.Sector22Cores37.Core72": "7c5109c842deee3cfba8d6ca81f635d5a7efd9410ea5bde5ba93baf6111faa9b",
+    "Prize.JSP404.Sector22Cores37.Core73": "b92a1577943422069595a03b12062d62e2782fe5439b61d40a2336ccaf9f0715",
+    "Prize.JSP404.Sector22Cores37.Core74": "4c4e2a79816082b85ee04385df51f7bdf735c61292b278fce553ca719890407c",
+    "Prize.JSP404.Sector22Cores37.Core75": "7c57c13f103b7cef65c04341fcd8f5e7eec474dad02330618f0654ddb1149a71",
+    "Prize.JSP404.Sector22Cores37.Core76": "a6fbbf478b9d8b35406b4c0bfddef013dcc2f72cd0e389980aa24e03b1ae02e6",
+    "Prize.JSP404.Sector22Cores37.Core77": "dec8fb5ff467f08c278d41df61a43cc0b5c6b4ebe5573b8120c3c19bcb794730",
+    "Prize.JSP404.Sector22Cores37.Core78": "b33e446e7ed7ac03f9eae4fed665c323c2b9c6e7a5bf404417744109b49efe8f",
+    "Prize.JSP404.Sector22Cores37.Core79": "684881f73d27ddfc9f06b6daee50969c94b023d4243a19809376888d1033b5ce",
+    "Prize.JSP404.Sector22Cores37.Core80": "21d69664d5424ac13188a0f5c626bb3801d5dccdeff63c2076807c1c15c7ef12",
+    "Prize.JSP404.Sector22Cores37.Core81": "1d39216d5d66d586151981b666085d99891d819dfe264f23facefeb815c0099d",
+    "Prize.JSP404.Sector22Cores37.Core82": "08e6e66284fe397cea3e8a63cdec44783e60c4796935df1552bb895859559ccf",
+    "Prize.JSP404.Sector22Cores37.Core83": "805ec5c06faa02136ba2d56f2a2a2a110643572626c6e502a1b517bb2a79670d",
+    "Prize.JSP404.Sector22Cores37.Core84": "d59d45c246934f684a419e540fc8b4047785e595c74f0aff9e20e23ff11de0fe",
+    "Prize.JSP404.Sector22Cores37.Core85": "6175bd229c0bb9dee225c514983b44f7b437d663da448fd215cfc31a0316e98d",
+    "Prize.JSP404.Sector22Cores37.Core86": "28d691903cbe35a71d591899351019627f40ad9d94eb95bf28b9a5b618d53a0a",
+    "Prize.JSP404.Sector22Cores37.Core87": "08d45613d5c28bdf6f8477f8fe99e20e3f7cde8fd8b1836c88db805eb6fdc232",
+    "Prize.JSP404.Sector22Cores37.Core88": "12311d1b6a48c1ec85d3acebcc3f0e3b6c347febc23931a55ad6e634a876be71",
+    "Prize.JSP404.Sector22Cores37.Core89": "a254c45d8c5ba9f0f554ca3c1641ccc48e7b7348f4fb1103bcb8e550070b86f6",
+    "Prize.JSP404.Sector22Cores37.Core90": "c15668557b50026a73a112f397a727f6a0f418053e8c5f396168076728e5f6f5",
+    "Prize.JSP404.Sector22Cores37.Core91": "d6410bfaa13a4dec418583c8d7816319520b90cc1a135eb48bc907380d47c091",
+    "Prize.JSP404.Sector22Cores37.Core92": "41dc88668fde627b2ef596b91ec44a6887d940e64ccf996bba620e24d757f8d6",
+    "Prize.JSP404.Sector22Cores37.Core93": "86ddd51171abc52aa0569ff406d33c61cfbf7edde5c4e8aba1e61c553853d0ae",
+    "Prize.JSP404.Sector22Cores37.Core94": "7ee2ce7c014a67e27a9ccd4635b1be09d112498bd2601dc87ba0556b95b44d92",
+    "Prize.JSP404.Sector22Cores37.Core95": "f1e8aeb6ddbca06c1a94be634ecc0d0b2504f6f679bd5c8978eb931ee59750cd",
+    "Prize.JSP404.Sector22Cores38.Core00": "82c2ff3cce79757c6db96f22368df32e53a9e22e632067d770a113b40a3be12e",
+    "Prize.JSP404.Sector22Cores38.Core01": "db0b059aea30b7f5d807de0fff6e9556bda215a2f69b58be1164025af5fdb0f1",
+    "Prize.JSP404.Sector22Cores38.Core02": "e6169d13b790e71cb0d4efb1b30465f926fd51c7380b15756bf070a04a3ee34e",
+    "Prize.JSP404.Sector22Cores38.Core03": "0c52c3f89a47bfa000c8287b3b096746ecc8792b0de5cc67d29bde5336e457be",
+    "Prize.JSP404.Sector22Cores38.Core04": "5e6a2de2dedfa9245441921ca3c36bba9c930754b5d702cc88c2f4a4a20a14aa",
+    "Prize.JSP404.Sector22Cores38.Core05": "9314be1222a40f2b175ff6e6893599abf8fac7fbf301a1b982726a6fb902d877",
+    "Prize.JSP404.Sector22Cores38.Core06": "264e4e871583af79d38abd4cee221127673588dccb895817ea42a6c0d546d369",
+    "Prize.JSP404.Sector22Cores38.Core07": "d6c1efa3a4c928810ad8cb4a18a4cc031bec2f1e3be346788ee474bd78001f52",
+    "Prize.JSP404.Sector22Cores38.Core08": "8321206259b65d271dfd6a711289f1d4abe5a78cec905c9116c862506fac985e",
+    "Prize.JSP404.Sector22Cores38.Core09": "b2d436ad24bbc3937032ece2e8dabda5802166e466231a1715cf39f6cf9851b3",
+    "Prize.JSP404.Sector22Cores38.Core10": "c58c55ae4bf2fd7f36262893712b378c0c89db98db00cec5e13a2b5dabd4e8a4",
+    "Prize.JSP404.Sector22Cores38.Core11": "e86f54c7bd4062ac657ab5182c5a896b49fd91ef3da0ea8d5cad9cdc6d8eb769",
+    "Prize.JSP404.Sector22Cores38.Core12": "c9c54130c5060afa3ad873e141ea4b87807416b614e86deb75fe7a56c4a46010",
+    "Prize.JSP404.Sector22Cores38.Core13": "5f0d799e475544ef2988e9314a7b45e6ae03e8eba2eba4f1a57526b521d21b3e",
+    "Prize.JSP404.Sector22Cores38.Core14": "a2356656a9e3af49f92e8d41ba6fd1d4e292acc2b2b62d474f2d680ed5d4299a",
+    "Prize.JSP404.Sector22Cores38.Core15": "83699c02498202d689f09879e0a41034d505e454f12d679c21696afecab34336",
+    "Prize.JSP404.Sector22Cores38.Core16": "bf52bfd5e45bca8e557456cae1b81dd0f3aa5ad76f88c25bbe253ceffe7ca2c3",
+    "Prize.JSP404.Sector22Cores38.Core17": "4ae16340f392acbbfdca77471eed9c9d524e232842bed09093f24317e852340a",
+    "Prize.JSP404.Sector22Cores38.Core18": "fffd78cc7e9567d66473949e99764f923d29abfa24e3068af6bdf27a9687200a",
+    "Prize.JSP404.Sector22Cores38.Core19": "5af6911cd9b684df4933490f062559d3684da9209b9a6e7b9a3666881a33474b",
+    "Prize.JSP404.Sector22Course37": "d579f7ed96b753052c74d1f85ef21a61788f97748e6719ebb5eac7623a263810",
+    "Prize.JSP404.Sector22CourseCatalog37": "45f5e3ccb3afc0737c258828583c8c72c23e608e7d74b0e7320b9df17005a5c4",
+    "Prize.JSP404.Sector22Families": "c2049091168ce3ee3051e4502e387416143ba4634c86fc34089a5330d26bef05",
+    "Prize.JSP404.Sector22Finite": "f6593d4e7f21302eb801d7346b87bd4373d056863892729634b6c1e44452a5d0",
+    "Prize.JSP404.Sector22MiddleSelection": "a7c989b83054ce48ca65ad9fc5019dd236bd4689306c7349c2c8d31c3caea4b8",
+    "Prize.JSP404.Sector22Order": "f00c5de204436a7c5be9a99303fbaef2c0949208855876fb060ec7da3c0f03fb",
+    "Prize.JSP404.Sector22OrderClause": "355a3aa4aa62c359dea7e1e5a1aa8117bef924c03bbba65211617d827dcbbaaa",
+    "Prize.JSP404.Sector22Packing": "c5aaa5af2a0727e5156e34e05fa5715fed88006ab256e9c98133989c0c6b09c6",
+    "Prize.JSP404.Sector22Packing37": "5df3f0237980c41684862b3788ee5febbdc682f755ccd02d291181bbb4a8f44a",
+    "Prize.JSP404.Sector22PackingAssembly": "b6bbb92dce9b7470cde77e0d83f06c2a163f4a4c1277f0ab1eb5d7738f27f3f1",
+    "Prize.JSP404.Sector22PackingRefutation": "bab027f62b4dcee56588c0f90e8e83f6f5b4f0758fb4c62a739bf3dc2300cd0e",
+    "Prize.JSP404.Sector22PackingSemantics": "237c5b97ebad9387af29cea03aec4c94785f23b45b683d0de50a886a3910b31c",
+    "Prize.JSP404.Sector22PaletteAssembly": "e294426a1a135a7310c46fb600fd917b0be94e4031eb96edd34189619b0eda51",
+    "Prize.JSP404.Sector22PaletteColors": "fd935fe40ad1534cf906b6478f6c83956070ef53e433126ce2e2429726f6a2e5",
+    "Prize.JSP404.Sector22PaletteExclusion": "d42127273dc8d1341945703eda06460b7e0bee3020f50d1ed38ceb3736dfe9cf",
+    "Prize.JSP404.Sector22PaletteRefutation": "00bc286fbc8a243b1f4c3f907bedafab5f610768dfbe30b11a4272acabf37fcb",
+    "Prize.JSP404.Sector22PaletteSemantics": "288c446a9676ca3b8c4c8e5616d0a1f417a2e94ef04913d4c248982a18e37b8f",
+    "Prize.JSP404.Sector22RotatedRows": "4efe5bb05186a1bb72dbe25959261fce5cef453d2a2146a394ada3ff88ce09f2",
+    "Prize.JSP404.Sector22RowRotation": "338be93bfea1562036c13b11e80f821df0ae2e4a0b387542cc2132eb0db3541e",
+    "Prize.JSP404.Sector22SelectedRows": "02407f801310b028bf9a6892a74963e03ad6007c1b6f929db46635d89bbe9c47",
+    "Prize.JSP404.Sector22Steps37.Step00": "90c9b68701d6018c152227959ce7d2edc3e3c2060b2126829fa8fbeea7e3d232",
+    "Prize.JSP404.Sector22Steps37.Step00Certificate": "cf10e939173c918fe21f099c389a9fda47843394826e3cbbe615904c82909c39",
+    "Prize.JSP404.Sector22Steps37.Step01": "9f00362f682a42000f67af14be7fb3a4e9628094f80d8cd2fef5a284be4847b7",
+    "Prize.JSP404.Sector22Steps37.Step01Certificate": "6f0a56ffeeccbe63177caacc5c30b59910a57aebeeb8b658ffcc0df109902570",
+    "Prize.JSP404.Sector22Steps37.Step02": "1113681a227d2e518221e7924bfca93d458db52e3f093c3026ac5e9fbea1bbd6",
+    "Prize.JSP404.Sector22Steps37.Step02Certificate": "06290692d5ba95fee677961c1527cc09f0f42dfa83c9fc0ea6b0db38e166af1d",
+    "Prize.JSP404.Sector22Steps37.Step03": "1df697c6cc44997be40dabba65b4ce819d88221a406519ab24aa66b62664582a",
+    "Prize.JSP404.Sector22Steps37.Step03Certificate": "dccf40c218002538fc30f8e820188136fa79d2b73e8b14ff975821499ad1e21c",
+    "Prize.JSP404.Sector22Steps37.Step04": "5bba79aae69d469ad3e72e9119a533bd873b9bd204ab511520adb65d5a5a9896",
+    "Prize.JSP404.Sector22Steps37.Step04Certificate": "3710ced6a762dc535ae91af88b76aa5bcb3646b37dcb31ef3e272efc36395e2e",
+    "Prize.JSP404.Sector22Steps37.Step05": "4984caac1864a26762e67065e995c6c964d2b3acc4aa8b89093f70532119537b",
+    "Prize.JSP404.Sector22Steps37.Step05Certificate": "5a4694b737e54ad3708f62d6bab867deb2d977e0e7f92c14682d7721dca2106e",
+    "Prize.JSP404.Sector22Steps37.Step06": "9322c81fc1f8cdf6817afc5c8e696bfe9039eab03080a67deccea2cac1966319",
+    "Prize.JSP404.Sector22Steps37.Step06Certificate": "42046e6b1fa7c0d1d0845399fc46b88fe793317114d4bdacd3c1859d4ef4d9e4",
+    "Prize.JSP404.Sector22Steps37.Step07": "d18fa2299c6593b087ae51b9c6791c78c09e85d8c2ec4cc606d75ff83c5dd678",
+    "Prize.JSP404.Sector22Steps37.Step07Certificate": "b950054ddd7a7233f11b4978269d0b1c1fbda12d30949e7c49846c88e1846ca5",
+    "Prize.JSP404.Sector22Steps37.Step08": "2fb5fb1759c5e92b3af2f8b225226f9f8e9f5912c25f222374c1ddffb60bcdb1",
+    "Prize.JSP404.Sector22Steps37.Step08Certificate": "1cbfd043eefde87c6d9af59965c4c3b280cd491a0f8704082b8e0d059672efea",
+    "Prize.JSP404.Sector22Steps37.Step09": "d29684b5c7a564f67fe93d10ad7136ec3357424282d16ea6dd4f036e23f61c88",
+    "Prize.JSP404.Sector22Steps37.Step09Certificate": "604f867d68c803027ad8354d017258fbdc8b643c10defdca3621e69fe3da51df",
+    "Prize.JSP404.Sector22Steps37.Step10": "69f9f19e44e4b65213be50022f9ef8bf5fe03d168317551838d8874c5bc4477e",
+    "Prize.JSP404.Sector22Steps37.Step10Certificate": "6ce15d2c330f075403ab2dd15858b69a9f89ac138bb7b7b420987d812213dae8",
+    "Prize.JSP404.Sector22Steps37.Step11": "a63f32d3dd99b319db7759716b4405ddf42ff862079cb9419426c2c383a5a650",
+    "Prize.JSP404.Sector22Steps37.Step11Certificate": "e2e37092d7a29edebf2faa659403d2871d8d973cdc942bda0a48077d68ee96ec",
+    "Prize.JSP404.Sector22Steps37.Step12": "510aa84bf68a3ec4c9f9134c85c396b70927970071b4e407b029ee0091694546",
+    "Prize.JSP404.Sector22Steps37.Step12Certificate": "44734992857c7afef044bcf47c4b11953091699aa3d97115844e62e1aaf81e6a",
+    "Prize.JSP404.Sector22Steps37.Step13": "ee5b366b68c31fcaf66993c04ca32bbb044e9c202dcc5cafe14a7876ca3ecd5f",
+    "Prize.JSP404.Sector22Steps37.Step13Certificate": "13bfc0774fab9a606bdcb12c83a36604223ee3c7bb96846721b14c86f9b01c98",
+    "Prize.JSP404.Sector22Steps37.Step14": "0168237071e6377ad0a19658e72ae949111b203e00a35606dc9d8247847130f2",
+    "Prize.JSP404.Sector22Steps37.Step14Certificate": "bb0994992aa3de82af13416924e75f2dedc747cf4f966d115c70122330087a37",
+    "Prize.JSP404.Sector22Steps37.Step15": "16be8f9e3aef8fa88be61ca98e65d6cdbe5ff7eae5754ffb51acc7f2483b2790",
+    "Prize.JSP404.Sector22Steps37.Step15Certificate": "9a922307f2601d66f3e072cacabf922cf7a5687d2a3b2666570a3a18ee358fd7",
+    "Prize.JSP404.Sector22Steps37.Step16": "97add4afb44d56c8ab9722eb1ebe87f1f8eb935f5cefee9de9a65a8d2874fcc5",
+    "Prize.JSP404.Sector22Steps37.Step16Certificate": "0aec8359cb4412281c0c5170cc6f70880e48abd9394e4284ab14ba80460414a9",
+    "Prize.JSP404.Sector22Steps37.Step17": "a9fef36ab14ae8eb7985bcb0fa05511dcc35d60fce50a0988842054591661acb",
+    "Prize.JSP404.Sector22Steps37.Step17Certificate": "a3f5e8df3f9bfead24c37f75f1a752743b4e181fa943cb38b7fa22d39c519e64",
+    "Prize.JSP404.Sector22Triangle": "5a1aa17c3a1c1a6a760bf2191e128d077ab87a8a46348dbcc199f230aebd8ba0",
+    "Prize.JSP404.Sector22TriangleCore": "2f290041d22fab4b672fece96429eb770a22f6f456b0621ae78e819f9d9d377b",
+    "Prize.JSP404.Sector22TriangleCoreCheck": "90eec8d640bcde40d485360e913dd40caf02191c005996f1ab0eb799503007fd",
+    "Prize.JSP404.Sector22TriangleCoreData": "59ff7c704251c8759b58e1b63ed5f53e90e3d87c34de9437f8990b3d6fcd29fc",
+    "Prize.JSP404.Sector22Windows": "1d5400bf4db2e6abc4a5a0ed987681e4c129a7d7ec81c0fc5c4e75cd6a8aadf8",
+    "Prize.JSP404.Sector26Quantization": "925a7a157f02505717a9632bebea9dad23978f0361d298ba3cfaeeeaa9e77ccc",
+    "Prize.JSP404.Sector26Types": "b3fa688bbe531a3780245703cb38c4ebee22eecc608d9a6714313dc4f5f90469",
+    "Prize.JSP404.SectorCapacity": "244c25c5f8c06d5f50b2cd1a9237a267ba357f564b5d5d1f167a28a60759cc02",
+    "Prize.JSP404.Sharpness": "353a8d6078cd9fbd694445478c3977dddb967b238bcd5123935920a8a5152476",
+    "Prize.JSP404.StrictUniformLowerBound": "c9e4fcb73fbdc75db6ee01bfacfdeeb7704f03c799e0d858f7a986f54c38dc96",
+    "Prize.JSP404.ThirtyeightExact": "3e12c68f16e9cc839a8cc0fbaaa52e3f3e86b2a8ca01fbd7416c6258de3a9ae4",
+    "Prize.JSP404.ThirtynineExact": "77340dbae771dbad9f352373d30d71b09eda7dc44fa4b6aab95b4b2bcd969535",
+    "Prize.JSP404.ThirtysevenExact": "a61caf3b82d6140084c2182e801acbf3bf843c3f30b3731139fbfa5a864fbc68",
+    "Prize.JSP404.ThreeCentreCapacity": "ba5489439a156cca0c0dba2eb6174d97d1e9f5a8313a04f23222fd25e7b514dc",
+    "Prize.JSP404.UniformSectorLowerBound": "3713b7a8e81b715c2f88c5cdc45c6b16cf6ceefd94732a9581076516624a69ae"
+  },
+  "log_sha256": {
+    "jsp404-thirtyseven-full-build-20261212.log": "f508aaed4ffa7b593a211b77e1f7bee2b8848dc7c12142a64c92054558c04ea7",
+    "jsp404-thirtyseven-full-audit-20261212.log": "8649f452075da66f1caec412bab5d14e960df62ed615eab9d5335e477b058a4b",
+    "jsp404-thirtyseven-bundle-build-20261212.log": "650057873015495c7f67b728d84fba449f24955f7a26d1bc8827dcdbe79f0b47",
+    "jsp404-thirtyseven-bundle-audit-20261212.log": "9ed793ef0ca68bf8d5792bf569dccea3e172fd55dd8c60b1099fffcbde95d408"
+  }
+}
