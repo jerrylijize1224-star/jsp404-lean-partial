@@ -1,5 +1,23 @@
 # JSP-000404: verified partial Lean development
 
+## December 20, 2026 · A necessary condition for 35 points
+
+Assume every angle in a set of 35 distinct plane points is strictly below 9π/11. Lean proves that there must be one point A and ten other points B such that every ray from each B to another point makes an angle **strictly below 8π/11** with BA. See [the theorem](Sector22Anchor35.lean) and the [proof package](jsp404-thirtyfive-reduction-20261220.tar.xz).
+
+The proof excludes two banded vertices using 46 local contradictions. In the remaining case, there must be exactly one banded vertex, ten single-arc vertices and 24 middle vertices. A coloring of 527 states with 23 colors rules out both extreme arc ranges after alignment. The package explains the geometric reduction. The exact 35-point lower bound remains open in this Lean project.
+
+The numerical target comes from [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). This update contributes the finite reductions and their formal verification. The full build passed 5,376 jobs and the audit checked 9,819 declarations. The main new theorem uses propext, Classical.choice and Quot.sound. See the [verification record](jsp404-thirtyfive-reduction-20261220-verification.json).
+
+```sh
+shasum -a 256 -c jsp404-thirtyfive-reduction-20261220.tar.xz.sha256
+tar -xJf jsp404-thirtyfive-reduction-20261220.tar.xz
+cd jsp404-thirtyfive-reduction-20261220
+shasum -a 256 -c MANIFEST.sha256
+lake exe cache get
+lake build
+lake env lean Prize/Audit.lean
+```
+
 ## December 13, 2026 · The sharp angle for 36 points is 1620/11 degrees
 
 Every set of 36 distinct points in the Euclidean plane contains three forming an angle of at least 9π/11 (about 147.272727°). For every larger threshold there is a 36-point example with all angles below it. The numerical value comes from Theorem 4.1 of Sendov's 1995 paper. This release formalizes the 36-point case in Lean. [Final theorem](ThirtysixExact.lean) · [Verification record](jsp404-thirtysix-exact-20261213-verification.json) · [Original paper](https://doi.org/10.1007/BF01874605)
