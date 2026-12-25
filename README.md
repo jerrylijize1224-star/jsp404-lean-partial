@@ -1,5 +1,19 @@
 # JSP-000404: verified partial Lean development
 
+## December 25, 2026 · A computer-assisted argument for 35 points
+
+The [argument](ThirtyfiveComputation.md) gives **α(35) = 9π/11 = (1620/11)°** using the previous Lean reduction and three finite refutations. The value appears in [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). The contribution here is the finite argument and the replayable certificates.
+
+The checker reconstructs the formulas, verifies 4,168 local exclusions and checks 142,035 reverse unit propagation steps. The geometric justification of the final encoding is given in the note. **A complete Lean derivation for 35 points remains open in this project.** The package includes the December 20 Lean development and its original verification records unchanged. The replay uses Python 3.9 or later with assertions enabled and requires no solver.
+
+```sh
+shasum -a 256 -c jsp404-thirtyfive-computation-20261225.tar.xz.sha256
+tar -xJf jsp404-thirtyfive-computation-20261225.tar.xz
+cd jsp404-thirtyfive-computation-20261225
+shasum -a 256 -c MANIFEST.sha256
+python3 -B research/work35/independent/recheck.py
+```
+
 ## December 20, 2026 · A necessary condition for 35 points
 
 Assume every angle in a set of 35 distinct plane points is strictly below 9π/11. Lean proves that there must be one point A and ten other points B such that every ray from each B to another point makes an angle **strictly below 8π/11** with BA. See [the theorem](Sector22Anchor35.lean) and the [proof package](jsp404-thirtyfive-reduction-20261220.tar.xz).

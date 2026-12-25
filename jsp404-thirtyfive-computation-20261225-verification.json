@@ -1,0 +1,32 @@
+{
+  "scope": "Computer-assisted argument for 35 points with a human geometric bridge. No new complete Lean theorem claimed.",
+  "previous_lean_commit": "7b7dda455a149fca157e241e36c047b4dc2d0224",
+  "previous_lean_archive_sha256": "bef3bd9d18aa81d1e594f344b14fff204f1906111a2653a899b740e9c6d8ced0",
+  "archive_sha256": "1667a6f600b8d5411de9135fe0753d7117739f6e144d61af17130b248bdfe535",
+  "files": 284,
+  "inputs_sha256": {
+    "research/work35/independent/recheck.py": "ef886dd8e1aa267b4843390b726eb461f2e9a961e40c422d89adb1a3c6faa079",
+    "research/jsp404-thirtyfive-computational.md": "261db7ff7570880980ba8dea109c3e3a3019bf2b030409e5a3b1b47ee87574a2",
+    "research/work35/independent/proofs/k3.rup.xz": "f717705e7651a1ccb17e2dc73b11c4cc283de3c31431709e8e9ca91dc754b919",
+    "research/work35/independent/proofs/k4.rup.xz": "bbfbf1dcaa5f09413415090bd652f7a7e6831a87c0d17ec853bd02b5e0925bad",
+    "research/work35/independent/proofs/k5.rup.xz": "949d50dfe89df21745a216aa40b49ffb9f63a46f072c218d8d17932aa34358ca",
+    "research/work35/cuts-3-0-3-2-1f.jsonl": "daaaedae58ebe0fdf14ef810f6f5bf5a805d5ca8a4e1ffdf515f29dfe5aa0379",
+    "research/work35/cuts-4-0-4-2-0f.jsonl": "e85a1bf1651234168f96a29afb36429573823b490e5d604b61b6ea64c4154bba",
+    "research/work35/cuts-5-0-5-2-0f.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "python": "3.9.6",
+  "command": "python3 -B research/work35/independent/recheck.py",
+  "output": [
+    "3 1070 verified cuts Counter({'triangle': 1928, 'strict-cycle': 1596, 'axis-zero': 1})",
+    "Variables 936 clauses 91664 sha256 2edcec9f774598789b4b32ec4a0eb6cd04e19c2ad1c1fecf45cffaf94abb8e9b",
+    "UNSAT by checked unit propagation, 59733 RUP steps",
+    "4 1189 verified cuts Counter({'triangle': 560, 'strict-cycle': 83})",
+    "Variables 1033 clauses 117017 sha256 1df61bf665cc5594169c09e5e9bed348fad0e25191d4c0bb47cbb4b7c542874d",
+    "UNSAT by checked unit propagation, 59612 RUP steps",
+    "5 1189 verified cuts Counter()",
+    "Variables 1001 clauses 93106 sha256 d17300087eae635f117f6c00363714d2bcd35b9ba6f6fd8dd628ba7585600e46",
+    "UNSAT by checked unit propagation, 22690 RUP steps"
+  ],
+  "assertions": true,
+  "manifest_verified": true
+}
