@@ -1,5 +1,24 @@
 # JSP-000404: verified partial Lean development
 
+## December 26, 2026 · The 35-point reduction now has two cases
+
+A hypothetical counterexample to the 35-point bound produces a realization with one of **55 cyclic layouts**, 24 occupied colors among 28, and minimum sector 3, 4 or 5. The Lean proof obtains the layout from the direction model, including the edge back to the anchor. The color, edge and order conditions all refer to a single realization.
+
+The three propositional refutations are kernel checked. The complete geometric bridge is checked for k=5, leaving k=3,4. The numerical target is **9π/11** from [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). This update formalizes part of the finite proof. The project has no complete Lean theorem yet for 35 points or all cardinalities. The earlier [mathematical argument](ThirtyfiveComputation.md) and replay data remain available.
+
+The full project build completed 5,391 jobs. The audit checked 9,887 declarations including 68 additions. The reported dependencies are subsets of `propext`, `Classical.choice` and `Quot.sound`. The source package contains 264 project modules and the focused audit. The two largest certificates use separately checked intermediate theorems to limit peak memory.
+
+
+```sh
+shasum -a 256 -c jsp404-thirtyfive-lean-20261226.tar.xz.sha256
+tar -xJf jsp404-thirtyfive-lean-20261226.tar.xz
+cd jsp404-thirtyfive-lean-20261226
+shasum -a 256 -c MANIFEST.sha256
+lake exe cache get
+lake build
+lake env lean Prize/Audit.lean
+```
+
 ## December 25, 2026 · A computer-assisted argument for 35 points
 
 The [argument](ThirtyfiveComputation.md) gives **α(35) = 9π/11 = (1620/11)°** using the previous Lean reduction and three finite refutations. The value appears in [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). The contribution here is the finite argument and the replayable certificates.
