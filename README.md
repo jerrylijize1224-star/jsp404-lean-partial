@@ -1,5 +1,24 @@
 # JSP-000404: verified partial Lean development
 
+## December 26, 2026 · The sharp angle at 35 points is 1620/11 degrees
+
+Lean proves **α(35) = 9π/11**. Any 35 distinct points in the Euclidean plane determine an angle at least this large. Every larger threshold admits a counterexample. The statement and its proof are in [ThirtyfiveExact.lean](ThirtyfiveExact.lean). The numerical value appears in [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). The finite reduction and its Lean implementation are project work.
+
+All three branches now have geometric proofs linked to the actual refutations. The combined refutations use 75,668 retained input clauses and 60,347 proof steps. The full project build completed 5,400 jobs. The audit covered 9,922 declarations. The final theorem depends on `propext`, `Classical.choice` and `Quot.sound`.
+
+The exact values for 3–32 and 35–40 are formalized in this project. The cases of 33 and 34 points and the general formula remain open here. Earlier entries below describe the status at their dates.
+
+```sh
+shasum -a 256 -c jsp404-thirtyfive-exact-20261226.tar.xz.sha256
+tar -xJf jsp404-thirtyfive-exact-20261226.tar.xz
+cd jsp404-thirtyfive-exact-20261226
+shasum -a 256 -c MANIFEST.sha256
+lake exe cache get
+export LEAN_NUM_THREADS=1
+lake build
+lake env lean Prize/Audit.lean
+```
+
 ## December 26, 2026 · The 35-point reduction now has two cases
 
 A hypothetical counterexample to the 35-point bound produces a realization with one of **55 cyclic layouts**, 24 occupied colors among 28, and minimum sector 3, 4 or 5. The Lean proof obtains the layout from the direction model, including the edge back to the anchor. The color, edge and order conditions all refer to a single realization.
