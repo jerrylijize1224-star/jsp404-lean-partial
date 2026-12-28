@@ -1,5 +1,23 @@
 # JSP-000404: verified partial Lean development
 
+## December 28, 2026 · The sharp angle at 34 points
+
+**Computer-assisted result.** The sharp angle at 34 points is **9π/11 = 1620/11 degrees**. The [geometric argument](jsp404-thirtyfour-computational.md) and [two-banded case](jsp404-thirtyfour-pair.md) use the earlier Lean results and six independently replayed finite contradictions. The target value appears in [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). This project supplies the finite argument and verification material. The new 34-point proof has not been formalized in Lean.
+
+The exact Lean results cover 3–32 and 35–40 points. Including the 34-point computation leaves 33 points in that range. The general formula remains unproved here.
+
+To verify the 5,216 local certificates and 542,385 proof steps, use Python 3.9 or newer with assertions enabled. The replay runs offline. Older entries below record the status on their dates.
+
+```sh
+shasum -a 256 -c jsp404-thirtyfour-computation-20261228.tar.xz.sha256
+tar -xJf jsp404-thirtyfour-computation-20261228.tar.xz
+cd jsp404-thirtyfour-computation-20261228
+shasum -a 256 -c MANIFEST.sha256
+python3 -B research/work34/replay.py
+python3 -B research/work34/outer.py
+python3 -B research/work34/aligned.py
+```
+
 ## December 26, 2026 · The sharp angle at 35 points is 1620/11 degrees
 
 Lean proves **α(35) = 9π/11**. Any 35 distinct points in the Euclidean plane determine an angle at least this large. Every larger threshold admits a counterexample. The statement and its proof are in [ThirtyfiveExact.lean](ThirtyfiveExact.lean). The numerical value appears in [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). The finite reduction and its Lean implementation are project work.

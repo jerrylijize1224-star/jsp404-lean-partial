@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-28",
+  "status": "Computer-assisted sharp bound at 34 points. No Lean proof of the 34-point result yet.",
+  "angle": "9*pi/11",
+  "reference": "Bl. Sendov, Acta Math. Hungar. 69 (1995), Theorem 4.1, p. 42. https://doi.org/10.1007/BF01874605",
+  "prior_sources": "English and Russian papers previously consulted. No further priority search.",
+  "previous_lean_release": "25e181c7f793caa03e9f647b7520d152d99583f9",
+  "full_project_lean_proof_of_34": false,
+  "remaining_lean_cases_3_to_40": [
+    33,
+    34
+  ],
+  "remaining_including_computational_3_to_40": [
+    33
+  ],
+  "checked_formulas": {
+    "two-banded": {
+      "local_certificates": 355,
+      "variables": 481,
+      "clauses": 20485,
+      "rup_steps": 3667,
+      "cnf_sha256": "e46d178893dc1fba221934ea2d2c4afdec9a9b9fce15eddc605aabc3aabf91ea"
+    },
+    "ten": {
+      "local_certificates": 618,
+      "variables": 200,
+      "clauses": 11224,
+      "rup_steps": 61247,
+      "cnf_sha256": "f0098733db6b96cd50786f467eeb2d5d8726f2d2e859991eaa21c26f6b2fa737"
+    },
+    "single": {
+      "local_certificates": 3173,
+      "variables": 213,
+      "clauses": 23698,
+      "rup_steps": 194058,
+      "cnf_sha256": "68a6957c2bd05a3a1e6654f2cf500b944e605d8d0352b33019f5764d4c12fbb0"
+    },
+    "aligned-3": {
+      "local_certificates": 660,
+      "variables": 992,
+      "clauses": 79144,
+      "rup_steps": 48240,
+      "cnf_sha256": "1996cb72f25db0b7ab2698bbb7382de5f9e2cfaa4fa25ade3b3c4e587f940cf6"
+    },
+    "aligned-4": {
+      "local_certificates": 280,
+      "variables": 1089,
+      "clauses": 106742,
+      "rup_steps": 89056,
+      "cnf_sha256": "2ec714c8ff558b5c71b9f6bfcf147ca7fa7b5327233137fd42af730799ed9776"
+    },
+    "aligned-5": {
+      "local_certificates": 130,
+      "variables": 1057,
+      "clauses": 95638,
+      "rup_steps": 146117,
+      "cnf_sha256": "58e9e663859bcbdc24d88a612d85d6e3934e182c842ce510c14aede0fac63711"
+    }
+  },
+  "verified_local": 5216,
+  "verified_rup": 542385,
+  "total_clauses": 336931,
+  "verification": "Each of three offline commands was rerun from an isolated copy of the packaged files. The mathematical reduction is supplied in the accompanying notes."
+}
