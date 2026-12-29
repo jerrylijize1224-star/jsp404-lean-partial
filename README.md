@@ -1,5 +1,21 @@
 # JSP-000404: verified partial Lean development
 
+## December 29, 2026 · The sharp angle at 33 points
+
+**Computer-assisted result.** At 33 points the sharp angle is **9π/11 = 1620/11 degrees**. The [geometric proof](jsp404-thirtythree-computational.md) reduces the lower bound to 15 finite contradictions. The matching upper bound follows by deleting two points in the 35-point construction for each larger threshold. This also gives a second proof for 34 points. The numerical value is from [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). This project provides the finite argument and replayable certificates.
+
+Together with the computer-assisted results, all 38 sharp values from 3 through 40 are covered. Lean proofs cover 36 of these values, at 3–32 and 35–40. The arguments at 33 and 34 still require formalization. The general formula remains unproved here.
+
+Download the [replay package](jsp404-thirtythree-computation-20261229.tar.xz) and [checksum](jsp404-thirtythree-computation-20261229.tar.xz.sha256). Use Python 3.9 or newer with assertions enabled. The checks cover 28,518 local certificates, 1,200,959 input clauses and 1,302,049 reverse unit propagation steps. Replay works offline. The older entries below describe progress on their respective dates.
+
+```sh
+shasum -a 256 -c jsp404-thirtythree-computation-20261229.tar.xz.sha256
+tar -xJf jsp404-thirtythree-computation-20261229.tar.xz
+cd jsp404-thirtythree-computation-20261229
+shasum -a 256 -c MANIFEST.sha256
+python3 -B research/work33/check_all.py
+```
+
 ## December 28, 2026 · The sharp angle at 34 points
 
 **Computer-assisted result.** The sharp angle at 34 points is **9π/11 = 1620/11 degrees**. The [geometric argument](jsp404-thirtyfour-computational.md) and [two-banded case](jsp404-thirtyfour-pair.md) use the earlier Lean results and six independently replayed finite contradictions. The target value appears in [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). This project supplies the finite argument and verification material. The new 34-point proof has not been formalized in Lean.

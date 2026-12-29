@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-29",
+  "status": "Computer-assisted sharp bound at 33 points. No Lean proof of the 33-point result yet.",
+  "angle": "9*pi/11",
+  "reference": "Bl. Sendov, Acta Math. Hungar. 69 (1995), Theorem 4.1, p. 42. https://doi.org/10.1007/BF01874605",
+  "prior_sources": "English and Russian papers previously consulted. No further priority search.",
+  "previous_lean_release": "25e181c7f793caa03e9f647b7520d152d99583f9",
+  "previous_computation": "2705536a5a1e39c1c47a303dfa33bb46bcde4eae",
+  "full_project_lean_proof_of_33": false,
+  "remaining_lean_cases_3_to_40": [
+    33,
+    34
+  ],
+  "remaining_including_computational_3_to_40": [],
+  "checked_formulas": {
+    "centers-9": {
+      "local_certificates": 661,
+      "variables": 481,
+      "clauses": 20946,
+      "rup_steps": 3536,
+      "cnf_sha256": "76557e0c17eb908022b61bc2a649afbecb871fdd23a04f60c727e75e502a45bf"
+    },
+    "centers-10": {
+      "local_certificates": 1231,
+      "variables": 481,
+      "clauses": 61767,
+      "rup_steps": 14285,
+      "cnf_sha256": "aec5fd887724b322e34c88a45afe9147078864fb3f1be67562a4ef4524b0e8b5"
+    },
+    "eight-3": {
+      "local_certificates": 647,
+      "variables": 1036,
+      "clauses": 80584,
+      "rup_steps": 33071,
+      "cnf_sha256": "c040957d26fe9c8f8e4efc6ae9773de086b1ea72eaa8c9de64ae119cce15b705"
+    },
+    "eight-4": {
+      "local_certificates": 297,
+      "variables": 1133,
+      "clauses": 108499,
+      "rup_steps": 49053,
+      "cnf_sha256": "950355f54508c0fad4433df223efe4e39d41a405b59af6421c03d2158d0fd5cf"
+    },
+    "eight-5": {
+      "local_certificates": 199,
+      "variables": 1101,
+      "clauses": 97418,
+      "rup_steps": 92399,
+      "cnf_sha256": "8f2d5771b9fa99ec86419834b368652a27d8ceb7400702c91a7b8f00bb6747a3"
+    },
+    "plain-9": {
+      "local_certificates": 8148,
+      "variables": 228,
+      "clauses": 33406,
+      "rup_steps": 208796,
+      "cnf_sha256": "7810ae242c212638a55fb8fe1fffced3af449ca22f87b900703e92c2a15bfd7c"
+    },
+    "plain-10": {
+      "local_certificates": 1299,
+      "variables": 203,
+      "clauses": 18659,
+      "rup_steps": 122678,
+      "cnf_sha256": "eaef30db7de60c3ff9ee79afa16360ca60dceee4cd4c9d6484f7defa9ec899eb"
+    },
+    "center-9-2": {
+      "local_certificates": 951,
+      "variables": 935,
+      "clauses": 72984,
+      "rup_steps": 32916,
+      "cnf_sha256": "497c9dc74a8febe67fd2f16bf6345195a8912be490e07cadedff0291199190d1"
+    },
+    "center-9-3": {
+      "local_certificates": 5900,
+      "variables": 994,
+      "clauses": 90444,
+      "rup_steps": 65097,
+      "cnf_sha256": "4e72a228bcc3a968349d2aded639c7a51dd27c4373248e0c669a93ecc3e3194f"
+    },
+    "center-9-4": {
+      "local_certificates": 1116,
+      "variables": 1091,
+      "clauses": 113628,
+      "rup_steps": 121553,
+      "cnf_sha256": "c7e8fcec210b2f8b09d3d61d178e5aa885c4043573539b9925de50b499bc8699"
+    },
+    "center-9-5": {
+      "local_certificates": 360,
+      "variables": 1059,
+      "clauses": 101918,
+      "rup_steps": 137682,
+      "cnf_sha256": "6975e719e4117e277d42fcd71167f8de22903110830501173e74d023c92d8a00"
+    },
+    "center-10-2": {
+      "local_certificates": 2093,
+      "variables": 893,
+      "clauses": 79869,
+      "rup_steps": 68200,
+      "cnf_sha256": "b63383d065201445578f8dd8f730dc55d0206b4cc9806cc19e15f7ceffccf328"
+    },
+    "center-10-3": {
+      "local_certificates": 4415,
+      "variables": 952,
+      "clauses": 94587,
+      "rup_steps": 141064,
+      "cnf_sha256": "559a23b762f5915f5e88c2776ea20c447f24502b3e73168cc2212d67dd7ee01f"
+    },
+    "center-10-4": {
+      "local_certificates": 915,
+      "variables": 1049,
+      "clauses": 118882,
+      "rup_steps": 166959,
+      "cnf_sha256": "a261a1a2bb42546a80ea43e241a0b1a7d0fd7aba9de45c5604d00897ba4e5a03"
+    },
+    "center-10-5": {
+      "local_certificates": 286,
+      "variables": 1017,
+      "clauses": 107368,
+      "rup_steps": 44760,
+      "cnf_sha256": "5fb24c9579c4f3813d1f3eba262e821dbfc9ad82ba3c57bac1642770ead94909"
+    }
+  },
+  "verified_local": 28518,
+  "verified_rup": 1302049,
+  "total_clauses": 1200959,
+  "verification": "All cases replayed from an isolated copy of the unpacked archive and matched the original log. The geometric reduction is given separately in the proof note."
+}
