@@ -1,5 +1,23 @@
 # JSP-000404: verified partial Lean development
 
+## December 30, 2026 · Exact Lean results at 61 and 62 points
+
+**Lean proves α(61) = α(62) = 5π/6 = 150°.** The theorem `sixtyone_sixtyfour_isSharpBound` covers all four sizes 61 through 64. The [proof outline](jsp404-sixtyone-exact.md) explains how a change of angular origin forces a cycle of ten strictly decreasing edge fractions. The [Lean theorem](SixtyoneExact.lean) is about arbitrary distinct points in the Euclidean plane. The value appears in [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605).
+
+Both new equalities use only `propext`, `Classical.choice` and `Quot.sound`. The project build completed 5,407 jobs and 9,989 axiom reports. A second build of just the 15 local source modules in this package used the pinned dependencies and checked all 67 new reports. Earlier results at 33 and 34 remain computer-assisted. The general formula still requires a proof.
+
+Download the [source package](jsp404-sixtyone-exact-20261230.tar.xz) and [checksum](jsp404-sixtyone-exact-20261230.tar.xz.sha256). Earlier entries describe progress on their respective dates.
+
+```sh
+shasum -a 256 -c jsp404-sixtyone-exact-20261230.tar.xz.sha256
+tar -xJf jsp404-sixtyone-exact-20261230.tar.xz
+cd jsp404-sixtyone-exact-20261230
+shasum -a 256 -c MANIFEST.sha256
+lake exe cache get
+lake build
+lake env lean Prize/Audit.lean
+```
+
 ## December 29, 2026 · The sharp angle at 33 points
 
 **Computer-assisted result.** At 33 points the sharp angle is **9π/11 = 1620/11 degrees**. The [geometric proof](jsp404-thirtythree-computational.md) reduces the lower bound to 15 finite contradictions. The matching upper bound follows by deleting two points in the 35-point construction for each larger threshold. This also gives a second proof for 34 points. The numerical value is from [Sendov, Theorem 4.1, p. 42](https://doi.org/10.1007/BF01874605). This project provides the finite argument and replayable certificates.
